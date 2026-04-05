@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+       Add this line to your existing res/values/ids.xml file.
+       If you don't have one, create this file at res/values/ids.xml
+   -->
+    <item name="yearTabScrollView" type="id"/>
+
+</resources>
